@@ -1,0 +1,15 @@
+#atelier {scroll-margin-top:5rem}
+#atelier h2 {font-size:clamp(2.2rem,6vw,4.5rem);margin:0 0 1rem}
+.atelier-grid {display:grid;grid-template-columns:minmax(0,4fr) minmax(0,5fr);gap:clamp(1rem,4vw,4rem);align-items:start}
+.atelier-folha {margin:0;background:#ece4d2;padding:12px 12px 9px;color:#211d18;transform:rotate(-1deg);box-shadow:5px 6px 0 #a62e57}
+.atelier-folha img {display:block;width:100%;height:clamp(310px,48vw,560px);object-fit:contain;background:#dfd1b9}
+.atelier-folha figcaption {font-size:.85rem;padding:.6rem .3rem 0}
+#at-form {display:grid;gap:.8rem}
+#at-form fieldset {display:grid;gap:.65rem;border:1px solid var(--linha2);border-radius:10px;padding:12px;min-width:0}
+#at-form legend,#at-form>label {font-weight:700}
+#at-form input[type=file] {width:100%;font:inherit;font-size:.8rem;margin-top:4px}
+.at-modos,.at-acoes,#at-mini {display:flex;gap:.65rem;flex-wrap:wrap;align-items:center}
+.at-modos label {cursor:pointer}
+#at-mini img {width:60px;height:60px;object-fit:cover;border-radius:6px}
+#at-status:empty {display:none}
+@media(max-width:680px){.atelier-grid{grid-template-columns:1fr}.atelier-folha img{height:300px}}
